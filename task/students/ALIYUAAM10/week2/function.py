@@ -1,0 +1,6 @@
+name1 = input("Enter your name: ")
+name2 = input("Enter your name: ")
+name3 = input("Enter your name: ")
+name4 = input("Enter your name: ")
+name5 = input("Enter your name: ")
+print(f"Hello {name1}, {name2}, {name3}, {name4}, and {name5}! Welcome to the program.")
